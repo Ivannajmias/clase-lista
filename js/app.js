@@ -297,7 +297,7 @@ function vClase() {
   if (ui.openDe !== c.id) { ui.openDe = c.id; ui.open = c.bloques[0]?.id; }
   if (ui.snap?.id !== c.id) ui.snap = { id: c.id, col: rut ? 'rutinas' : 'clases', json: JSON.stringify(c), nueva: ui.rutNueva === c.id };
   const tramos = c.bloques.flatMap(b => b.items).filter(i => getEx(i.ex).int);
-  const perfil = !total ? '' : sp ? `<div class="perfil" role="img" aria-label="Perfil de intensidad de la ruta">${tramos.map(i => `<i style="flex:${i.seg};--h:${getEx(i.ex).int * 20}%;--k:${COL_INT[getEx(i.ex).int]}"></i>`).join('')}</div>` : reparto(c);
+  const perfil = !total ? '' : sp ? `<p class="perfil-t"><b>Intensidad tramo por tramo</b><span>más alto, más fuerte</span></p><div class="perfil" role="img" aria-label="Intensidad de cada tramo de la clase, en orden">${tramos.map(i => `<i style="flex:${i.seg};--h:${getEx(i.ex).int * 20}%;--k:${COL_INT[getEx(i.ex).int]}"></i>`).join('')}</div>` : reparto(c);
   const musica = (b, i) => {
     const m = cancion(i), r = cadencia(i);
     return `<button class="mus ${m ? 'hay' : ''}" data-act="cancion" data-b="${b.id}" data-i="${i.id}">${m ? `<i class="pt ${!m.bpm ? '' : encaja(m.bpm, r) ? 'ok' : 'no'}"></i><span>${esc(m.n)}${m.art ? ' · ' + esc(m.art) : ''}</span><small>${i.de ? 'desde ' + reloj(i.de) : m.bpm ? m.bpm + ' BPM' : ''}</small>` : `${ico('nota', 16, 2.2)}Canción`}</button>`;

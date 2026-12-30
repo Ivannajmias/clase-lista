@@ -1,5 +1,5 @@
 // Service worker: deja la app disponible sin conexión. Subir VERSION en cada publicación.
-const VERSION = 'myclass-v14';
+const VERSION = 'myclass-v15';
 const ESPERA_RED_MS = 3000;
 const ARCHIVOS = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/bpm.js', 'js/canciones.js', 'js/data.js', 'js/figure.js', 'js/gen.js', 'js/rutinas.js',
   'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
