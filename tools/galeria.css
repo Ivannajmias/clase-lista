@@ -1,0 +1,7 @@
+body { margin: 8px; font: 11px system-ui; background: #F4ECE0; }
+#g { display: flex; flex-wrap: wrap; gap: 6px; }
+.c { background: #fff; border-radius: 8px; padding: 4px; }
+.c b { display: block; max-width: 100%; white-space: nowrap; overflow: hidden; }
+.r { display: flex; gap: 2px; }
+.r i { display: block; width: 92px; background: #FBE3D4; border-radius: 6px; }
+.r svg { display: block; }
