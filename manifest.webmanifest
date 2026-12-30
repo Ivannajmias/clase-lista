@@ -1,6 +1,6 @@
 {
-  "name": "Clase Lista",
-  "short_name": "Clase Lista",
+  "name": "MyClass",
+  "short_name": "MyClass",
   "description": "Planificador de clases de funcional, pilates y spinning",
   "lang": "es",
   "start_url": "./",
